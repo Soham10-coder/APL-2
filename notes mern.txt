@@ -1,0 +1,5 @@
+let is only accessible in block 
+if let is globally declared accessible inside and outside block
+loops
+for loop 
+for...of..forfor each
